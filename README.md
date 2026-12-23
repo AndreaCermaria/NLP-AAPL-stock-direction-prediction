@@ -40,10 +40,3 @@ The Jupyter notebook contains the implementation and the original saved outputs,
 
 The original news and stock-price datasets and intermediate vectorised CSV are not included. The notebook is shared as a snapshot of the academic project and has not been rerun or independently verified for end-to-end reproducibility.
 
-## Further development
-
-- Use chronological or walk-forward validation and fit text embeddings exclusively on training data.
-- Align news publication timestamps with subsequent stock returns to reduce look-ahead bias.
-- Compare Skip-gram and CBOW on a consistent evaluation set.
-- Evaluate the economic significance of any out-of-sample predictive signal.
-
